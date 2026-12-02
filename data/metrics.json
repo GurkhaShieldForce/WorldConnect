@@ -3,10 +3,10 @@
   {
    "error": "ValueError: parsed zero observations",
    "metric": "grid-carbon-intensity-world",
-   "on": "2026-11-30"
+   "on": "2026-12-02"
   }
  ],
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "metrics": {
   "diesel-price-us": {
    "cadence": "weekly",
@@ -14,10 +14,6 @@
    "node": "diesel-fuel",
    "scope": "us",
    "series": [
-    [
-     "2025-10-06",
-     3.711
-    ],
     [
      "2025-10-13",
      3.665
@@ -253,11 +249,15 @@
     [
      "2026-11-23",
      5.695
+    ],
+    [
+     "2026-11-30",
+     5.474
     ]
    ],
    "source": "fred-gasdesw",
    "unit": "USD/gal",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   "electricity-price-us": {
    "cadence": "monthly",
@@ -508,7 +508,7 @@
    ],
    "source": "fred-apu000072610",
    "unit": "USD/kWh",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   "food-at-home-cpi": {
    "cadence": "monthly",
@@ -759,7 +759,7 @@
    ],
    "source": "fred-cusr0000saf11",
    "unit": "index",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   "grid-carbon-intensity-us": {
    "cadence": "annual",
@@ -774,7 +774,7 @@
    ],
    "source": "owid-carbon-intensity",
    "unit": "gCO2/kWh",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   "henry-hub-price": {
    "cadence": "monthly",
@@ -1025,7 +1025,7 @@
    ],
    "source": "fred-mhhngsp",
    "unit": "USD/MMBtu",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   "wheat-price-usd-t": {
    "cadence": "monthly",
@@ -1033,10 +1033,6 @@
    "node": "wheat-market",
    "scope": "global",
    "series": [
-    [
-     "2021-10-01",
-     294.0368182539682
-    ],
     [
      "2021-11-01",
      317.4373548133334
@@ -1272,11 +1268,15 @@
     [
      "2026-09-01",
      246.85180245
+    ],
+    [
+     "2026-10-01",
+     217.4910908317
     ]
    ],
    "source": "fred-pwheamtusdm",
    "unit": "USD/t",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   }
  }
 }
