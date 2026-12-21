@@ -3,30 +3,35 @@
   {
    "error": "ValueError: parsed zero observations",
    "metric": "grid-carbon-intensity-world",
-   "on": "2026-12-20"
+   "on": "2026-12-21"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "metric": "electricity-price-us",
-   "on": "2026-12-20"
+   "on": "2026-12-21"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "metric": "henry-hub-price",
-   "on": "2026-12-20"
+   "on": "2026-12-21"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "metric": "diesel-price-us",
-   "on": "2026-12-20"
+   "on": "2026-12-21"
+  },
+  {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "metric": "wheat-price-usd-t",
+   "on": "2026-12-21"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "metric": "food-at-home-cpi",
-   "on": "2026-12-20"
+   "on": "2026-12-21"
   }
  ],
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "metrics": {
   "diesel-price-us": {
    "cadence": "weekly",
@@ -794,7 +799,7 @@
    ],
    "source": "owid-carbon-intensity",
    "unit": "gCO2/kWh",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   "henry-hub-price": {
    "cadence": "monthly",
