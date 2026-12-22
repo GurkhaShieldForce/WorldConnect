@@ -3,35 +3,10 @@
   {
    "error": "ValueError: parsed zero observations",
    "metric": "grid-carbon-intensity-world",
-   "on": "2026-12-21"
-  },
-  {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "metric": "electricity-price-us",
-   "on": "2026-12-21"
-  },
-  {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "metric": "henry-hub-price",
-   "on": "2026-12-21"
-  },
-  {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "metric": "diesel-price-us",
-   "on": "2026-12-21"
-  },
-  {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "metric": "wheat-price-usd-t",
-   "on": "2026-12-21"
-  },
-  {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "metric": "food-at-home-cpi",
-   "on": "2026-12-21"
+   "on": "2026-12-22"
   }
  ],
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "metrics": {
   "diesel-price-us": {
    "cadence": "weekly",
@@ -282,7 +257,7 @@
    ],
    "source": "fred-gasdesw",
    "unit": "USD/gal",
-   "updated": "2026-12-18"
+   "updated": "2026-12-22"
   },
   "electricity-price-us": {
    "cadence": "monthly",
@@ -533,7 +508,7 @@
    ],
    "source": "fred-apu000072610",
    "unit": "USD/kWh",
-   "updated": "2026-12-18"
+   "updated": "2026-12-22"
   },
   "food-at-home-cpi": {
    "cadence": "monthly",
@@ -784,7 +759,7 @@
    ],
    "source": "fred-cusr0000saf11",
    "unit": "index",
-   "updated": "2026-12-18"
+   "updated": "2026-12-22"
   },
   "grid-carbon-intensity-us": {
    "cadence": "annual",
@@ -799,7 +774,7 @@
    ],
    "source": "owid-carbon-intensity",
    "unit": "gCO2/kWh",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "henry-hub-price": {
    "cadence": "monthly",
@@ -1050,7 +1025,7 @@
    ],
    "source": "fred-mhhngsp",
    "unit": "USD/MMBtu",
-   "updated": "2026-12-18"
+   "updated": "2026-12-22"
   },
   "wheat-price-usd-t": {
    "cadence": "monthly",
@@ -1301,7 +1276,7 @@
    ],
    "source": "fred-pwheamtusdm",
    "unit": "USD/t",
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   }
  }
 }
